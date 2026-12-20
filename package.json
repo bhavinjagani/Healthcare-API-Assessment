@@ -1,0 +1,32 @@
+{
+  "name": "healthcare-api-assessment",
+  "version": "1.0.0",
+  "description": "assessment ksensetech",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhavinjagani/Healthcare-API-Assessment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bhavinjagani/Healthcare-API-Assessment/issues"
+  },
+  "homepage": "https://github.com/bhavinjagani/Healthcare-API-Assessment#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
